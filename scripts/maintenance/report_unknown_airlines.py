@@ -56,8 +56,7 @@ def is_registration_callsign(callsign: str) -> bool:
             )
         or callsign.isdigit()
     )
-    
-    
+      
 def report_unknown_airlines() -> None:
     """Report flights with missing or unknown airline mappings."""
     
