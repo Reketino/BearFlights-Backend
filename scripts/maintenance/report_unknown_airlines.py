@@ -53,6 +53,7 @@ def is_registration_callsign(callsign: str) -> bool:
         or (
             callsign.startswith("N")
             and len (callsign) > 1
+            and callsign[1].isdigit()
             )
         or callsign.isdigit()
     )
