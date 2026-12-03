@@ -41,6 +41,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "WUK": "Wizz Air UK",
         "KLC": "KLM Cityhopper",
         "AJO": "Av8Jet",
+        "EXS": "Jet2",
     },
 
      "Middle East": {
