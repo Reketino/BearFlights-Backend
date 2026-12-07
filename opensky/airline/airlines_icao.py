@@ -44,7 +44,8 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "EXS": "Jet2",
         "JON": "Jonair",
         "AXY": "AirX Charter",
-        "BTX": "Volkswagen Airservice"
+        "BTX": "Volkswagen Airservice",
+        "AEE": "Aegean Airlines",
     },
 
      "Middle East": {
