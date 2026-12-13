@@ -48,6 +48,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "AEE": "Aegean Airlines",
         "CAZ": "Cat Aviation",
         "MMD": "Air Alsie",
+        "HZS": "Aviation Horizons Ltd."
     },
 
      "Middle East": {
