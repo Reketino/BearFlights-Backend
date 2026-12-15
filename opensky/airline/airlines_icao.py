@@ -49,7 +49,8 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "CAZ": "Cat Aviation",
         "MMD": "Air Alsie",
         "HZS": "Aviation Horizons Ltd.",
-        "UNI": "UNIcair"
+        "UNI": "UNIcair",
+        "HBN": "Hibernian Airlines"
     },
 
      "Middle East": {
