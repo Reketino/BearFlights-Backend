@@ -91,6 +91,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "DAL": "Delta Air Lines, Inc",
         "FJO": "FlexJet",
         "UAL": "United Airlines",
+        "CNV": "US Navy Air Logistics Office",
     },
 
 }
