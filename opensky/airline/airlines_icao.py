@@ -85,6 +85,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "ABF": "Scanwings",
         "VKG": "Sunclass Airlines",
         "WIF": "Widerøe",
+        "FXT": "FlexFlight",
     },
 
      "The United States of America": {
