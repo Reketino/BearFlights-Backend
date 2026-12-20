@@ -65,6 +65,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "PIA": "Pakistan International Airlines",
         "QTR": "Qatar Airways",
         "RJA": "Royal Jordanian",
+        "MSR": "EgyptAir",
     },
 
      "Military / State": {
