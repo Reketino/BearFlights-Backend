@@ -72,6 +72,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "SVF": "Swedish Armed Forces",
         "RRR": "UK Royal Air Force",
         "RCH": "United States Air Force Air Mobility Command",
+        "RFR": "Royal Air Force"
     },
 
      "Nordic": {
