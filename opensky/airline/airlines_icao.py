@@ -53,6 +53,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "HBN": "Hibernian Airlines",
         "JFA": "Jetfly Aviation",
         "GCK": "Glock Aviation",
+        "MCK": "aeroways",
     },
 
      "Middle East": {
