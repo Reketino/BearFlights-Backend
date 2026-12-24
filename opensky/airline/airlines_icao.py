@@ -91,6 +91,10 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "FXT": "FlexFlight",
         "WF3": "Widerøe",
     },
+     
+     "Other": {
+  
+     },
 
      "The United States of America": {
         "DAL": "Delta Air Lines, Inc",
