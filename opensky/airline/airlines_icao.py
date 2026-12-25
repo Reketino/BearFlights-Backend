@@ -93,7 +93,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
     },
      
      "Other": {
-  
+         "DAE": "DHL Aero Expreso",
      },
 
      "The United States of America": {
