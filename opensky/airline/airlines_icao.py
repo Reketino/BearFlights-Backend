@@ -9,6 +9,7 @@ AIRLINES_BY_REGION: dict[str, dict[str, str]] = {
         "ACA": "Air Canada",
         "CGS": "Air-JPL",
         "CJT": "Cargojet Airways",
+        "MBK": "Chrono Jet Inc.",
     },
 
      "Europe": {
