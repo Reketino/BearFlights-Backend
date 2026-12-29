@@ -1,10 +1,11 @@
 from __future__ import annotations
 
+import os
 from typing import Any, cast
 from dotenv import load_dotenv
 load_dotenv()
 
-import os
+
 from supabase import create_client
 from opensky.services.airline_service import AirlineService
 
