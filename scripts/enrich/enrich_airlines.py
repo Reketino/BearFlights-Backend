@@ -7,7 +7,6 @@ from typing import Any, cast
 from dotenv import load_dotenv
 
 
-
 from supabase import create_client
 from opensky.services.airline_service import AirlineService
 
