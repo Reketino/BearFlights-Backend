@@ -5,11 +5,13 @@ from collections import Counter
 
 from typing import Any, cast
 from dotenv import load_dotenv
-load_dotenv()
+
 
 
 from supabase import create_client
 from opensky.services.airline_service import AirlineService
+
+load_dotenv()
 
 supabase = create_client(
     os.environ["SUPABASE_URL"],
