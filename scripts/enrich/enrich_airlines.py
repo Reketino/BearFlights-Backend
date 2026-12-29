@@ -1,18 +1,22 @@
 from __future__ import annotations
-from typing import Any, cast
-from dotenv import load_dotenv
-load_dotenv()
 
 import os
+from collections import Counter
+
+from typing import Any, cast
+from dotenv import load_dotenv
+
 from supabase import create_client
 from opensky.services.airline_service import AirlineService
+
+load_dotenv()
 
 supabase = create_client(
     os.environ["SUPABASE_URL"],
     os.environ["SUPABASE_SERVICE_ROLE_KEY"],
 )
 
-# Enrichment script w/ limit of enriching 100 flights
+
 def enrich_airlines(limit: int = 500) -> None: # Wanna enrich more or less flights?, adjust int number. 
     res = (
         supabase
