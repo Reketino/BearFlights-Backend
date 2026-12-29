@@ -1,4 +1,5 @@
 from __future__ import annotations
+
 from typing import Any, cast
 from dotenv import load_dotenv
 load_dotenv()
