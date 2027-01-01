@@ -16,6 +16,8 @@ supabase = create_client(
     os.environ["SUPABASE_SERVICE_ROLE_KEY"],
 )
 
+PAGE_SIZE = 500
+
 def enrich_airlines(limit: int = 500) -> None: # Wanna enrich more or less flights?, adjust int number. 
     res = (
         supabase
