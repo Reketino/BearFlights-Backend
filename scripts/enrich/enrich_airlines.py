@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import os
 from collections import Counter
-
 from typing import Any, cast
+
 from dotenv import load_dotenv
 
 from supabase import create_client
@@ -15,6 +15,8 @@ supabase = create_client(
     os.environ["SUPABASE_URL"],
     os.environ["SUPABASE_SERVICE_ROLE_KEY"],
 )
+
+PAGE_SIZE = 500
 
 def enrich_airlines(limit: int = 500) -> None: # Wanna enrich more or less flights?, adjust int number. 
     res = (
